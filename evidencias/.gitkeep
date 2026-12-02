@@ -1,0 +1,20 @@
+# Evidencias — Capturas de prueba
+
+Este directorio está destinado a almacenar capturas reales de prueba de las skills de Alicia 🦊.
+
+## Estado actual
+
+| Skill | Estado |
+|---|---|
+| `diario-aprendizaje` | ⏳ Pendiente de prueba |
+| `analisis-historico` | ⏳ Pendiente de prueba |
+
+## Procedimiento de prueba
+
+Ver `README.md` → sección "Pruebas de las skills" para obtener instrucciones detalladas.
+
+## Notas
+
+- No incluir capturas falsas o generadas.
+- Solo añadir capturas reales tras ejecutar las pruebas.
+- Nombres sugeridos: `diario-aprendizaje-ejemplo1.png`, `analisis-historico-informe1.png`, etc.
